@@ -176,28 +176,28 @@ proxies:
   server: 79.127.184.104
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: United States_Peoria_ss_1021
+  name: Ireland_Dublin_ss_1021
+  password: PY_FJeygHOGpr_8C-F1gjGLjGJYAiDoL
+  port: 154
+  server: uk.fusetea.ir
+  type: ss
+- cipher: chacha20-ietf-poly1305
+  name: United States_Peoria_ss_1022
   password: SWBJ2eOCrLJkAAA
   port: 443
   server: 136.176.66.193
   type: ss
 - cipher: aes-256-gcm
-  name: United Kingdom_None_ss_1022
+  name: United Kingdom_None_ss_1023
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 185.176.204.18
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: France_None_ss_1023
+  name: France_None_ss_1024
   password: NcAXc0UZI6yQJE1p8QmOv8
   port: 8388
   server: 57.129.113.16
-  type: ss
-- cipher: aes-256-gcm
-  name: Germany_None_ss_1024
-  password: RexnBgU7EV5ADxG
-  port: 7001
-  server: 213.202.208.199
   type: ss
 - cipher: chacha20-ietf-poly1305
   name: Spain_Barcelona_ss_1025
@@ -337,7 +337,6 @@ proxies:
   port: 19999
   server: 202.50.253.72
   type: ss
-  udp: true
 - cipher: aes-256-gcm
   name: Italy_None_ss_1048
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -351,6 +350,7 @@ proxies:
   port: 19999
   server: 202.50.253.81
   type: ss
+  udp: true
 - cipher: aes-256-gcm
   name: Italy_None_ss_1050
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -377,7 +377,6 @@ proxies:
   port: 19999
   server: 202.50.253.45
   type: ss
-  udp: true
 - cipher: aes-256-gcm
   name: Italy_None_ss_1054
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -648,13 +647,13 @@ proxies:
   name: United Kingdom_Enfield_ss_1098
   password: k1dBOmOB4oqi7Ump37a1bQ
   port: 8080
-  server: 82.38.31.198
+  server: 82.38.31.186
   type: ss
 - cipher: chacha20-ietf-poly1305
   name: United Kingdom_Enfield_ss_1099
   password: k1dBOmOB4oqi7Ump37a1bQ
   port: 8080
-  server: 82.38.31.186
+  server: 82.38.31.194
   type: ss
 - cipher: aes-256-gcm
   name: Sweden_Stockholm_ss_10100
@@ -692,32 +691,26 @@ proxies:
   port: 19999
   server: 149.40.57.134
   type: ss
-- cipher: aes-256-gcm
-  name: United States_Miami_ss_10106
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.91.107.188
-  type: ss
 - cipher: chacha20-ietf-poly1305
-  name: South Africa_Johannesburg_ss_10107
+  name: South Africa_Johannesburg_ss_10106
   password: aduB9HGxQHjA2SBMRjkHX6
   port: 443
   server: 102.37.156.224
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: South Africa_Johannesburg_ss_10108
+  name: South Africa_Johannesburg_ss_10107
   password: Xsy8Ox4yOV3xLlpxtjzs3X
   port: 16233
   server: 102.133.165.160
   type: ss
-- name: Singapore_Singapore_trojan_10109
+- name: Singapore_Singapore_trojan_10108
   password: 13ad57a3-0db2-417d-9da3-85c6842c2534
   port: 27300
   server: f01.fzvip1.com
   skip-cert-verify: true
   sni: www.biliimg.com
   type: trojan
-- name: United States_San Francisco_trojan_10110
+- name: None_None_trojan_10109
   network: ws
   password: ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f
   port: 8443
@@ -729,7 +722,7 @@ proxies:
     headers:
       Host: jiangjc.pages.dev
     path: /
-- name: None_None_trojan_10111
+- name: None_None_trojan_10110
   network: ws
   password: '123456'
   port: 2096
@@ -741,15 +734,18 @@ proxies:
     headers:
       Host: 321dfbc6.uir-9i6.pages.dev
     path: /
-- name: United States_None_trojan_10112
+- name: United States_None_trojan_10111
+  network: tcp
   password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
   port: 20003
   server: sclass-c2.catcat321.com
+  skip-cert-verify: true
   sni: hk.catxstar.com
   type: trojan
+  udp: true
 - alpn:
   - http/1.1
-  name: Germany_Nuremberg_trojan_10113
+  name: Germany_Nuremberg_trojan_10112
   network: ws
   password: 790c6741-ea40-4af2-99e5-8eaf193d8acc
   port: 2053
@@ -761,75 +757,75 @@ proxies:
     headers:
       Host: wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id
     path: /tr/xgIpW572ghv1vWk0aW9?ed=2560
-- name: Singapore_Singapore_trojan_10114
+- name: Singapore_Singapore_trojan_10113
   password: 13ad57a3-0db2-417d-9da3-85c6842c2534
   port: 27100
   server: f01.fzvip1.com
   skip-cert-verify: true
   sni: www.biliimg.com
   type: trojan
-- name: Singapore_Singapore_trojan_10115
+- name: Singapore_Singapore_trojan_10114
   password: 13ad57a3-0db2-417d-9da3-85c6842c2534
   port: 27110
   server: f01.fzvip1.com
   skip-cert-verify: true
   sni: www.biliimg.com
   type: trojan
-- name: Singapore_Singapore_trojan_10116
+- name: Singapore_Singapore_trojan_10115
   password: 13ad57a3-0db2-417d-9da3-85c6842c2534
   port: 27315
   server: f01.fzvip1.com
   skip-cert-verify: true
   sni: www.biliimg.com
   type: trojan
-- name: Singapore_Singapore_trojan_10117
+- name: Singapore_Singapore_trojan_10116
   password: 13ad57a3-0db2-417d-9da3-85c6842c2534
   port: 27160
   server: f01.fzvip1.com
   skip-cert-verify: true
   sni: www.biliimg.com
   type: trojan
-- name: Singapore_Singapore_trojan_10118
+- name: Singapore_Singapore_trojan_10117
   password: 13ad57a3-0db2-417d-9da3-85c6842c2534
   port: 27190
   server: f01.fzvip1.com
   skip-cert-verify: true
   sni: www.biliimg.com
   type: trojan
-- name: Singapore_Singapore_trojan_10119
+- name: Singapore_Singapore_trojan_10118
   password: 13ad57a3-0db2-417d-9da3-85c6842c2534
   port: 27312
   server: f01.fzvip1.com
   skip-cert-verify: true
   sni: www.biliimg.com
   type: trojan
-- name: Malaysia_Kuala Lumpur_trojan_10120
+- name: Malaysia_Kuala Lumpur_trojan_10119
   password: 5931134d1cde66bf83a54acdfebe7ab2
   port: 443
   server: 47.250.84.25
   type: trojan
-- name: Singapore_Singapore_trojan_10121
+- name: Singapore_Singapore_trojan_10120
   password: 13ad57a3-0db2-417d-9da3-85c6842c2534
   port: 27305
   server: f01.fzvip1.com
   skip-cert-verify: true
   sni: www.biliimg.com
   type: trojan
-- name: Singapore_Singapore_trojan_10122
+- name: Singapore_Singapore_trojan_10121
   password: 13ad57a3-0db2-417d-9da3-85c6842c2534
   port: 27150
   server: f01.fzvip1.com
   skip-cert-verify: true
   sni: www.biliimg.com
   type: trojan
-- name: Singapore_Singapore_trojan_10123
+- name: Singapore_Singapore_trojan_10122
   password: 13ad57a3-0db2-417d-9da3-85c6842c2534
   port: 27240
   server: f01.fzvip1.com
   skip-cert-verify: true
   sni: www.biliimg.com
   type: trojan
-- name: Taiwan_Taichung_trojan_10124
+- name: Taiwan_Taichung_trojan_10123
   network: tcp
   password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
   port: 443
@@ -838,12 +834,30 @@ proxies:
   sni: zhilegelian444.bpca2026.top
   type: trojan
   udp: true
+- name: Singapore_Singapore_trojan_10124
+  network: tcp
+  password: fad9c91a-2f3e-4c44-aa99-d46d695575f0
+  port: 27200
+  server: f01.fzvip1.com
+  skip-cert-verify: true
+  sni: www.biliimg.com
+  type: trojan
+  udp: true
+- name: Singapore_Singapore_trojan_10125
+  network: tcp
+  password: fad9c91a-2f3e-4c44-aa99-d46d695575f0
+  port: 27160
+  server: f01.fzvip1.com
+  skip-cert-verify: true
+  sni: www.biliimg.com
+  type: trojan
+  udp: true
 - alpn:
   - h2
   client-fingerprint: firefox
   grpc-opts:
     grpc-service-name: ajv
-  name: United Kingdom_Dagenham_trojan_10125
+  name: United Kingdom_Dagenham_trojan_10126
   network: grpc
   password: N4Z737vvXJ-KqoLKc9pDgRcpSFTy8z4K
   port: 443
@@ -852,47 +866,22 @@ proxies:
   sni: fl.global-cdn.org
   type: trojan
   udp: true
-- cipher: chacha20-ietf-poly1305
-  name: Ireland_Dublin_ss_10126
-  password: eCUs1n3b2Fh9b6WATvkNILLBzYbruQ_X
-  port: 154
-  server: uk.fusetea.ir
-  type: ss
-  udp: true
-- cipher: chacha20-ietf-poly1305
-  name: Ireland_Dublin_ss_10127
-  password: PY_FJeygHOGpr_8C-F1gjGLjGJYAiDoL
-  port: 154
-  server: uk.fusetea.ir
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: Italy_None_ss_10128
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.18
-  type: ss
-  udp: true
-- alpn:
-  - ''
-  alterId: 0
+- alterId: 0
   cipher: auto
-  http-opts:
-    headers:
-      Host:
-      - down-cdn.dingtalk.com
-    method: GET
-    path:
-    - /x
-  name: United States_Buffalo_vmess_10129
-  network: http
-  port: 52080
-  server: 172.245.106.236
+  name: United States_Ashburn_vmess_10127
+  network: ws
+  port: 443
+  server: 47.86.90.31
+  servername: bywxdhirqkjj8xaz.v.3dns.vip
   skip-cert-verify: true
-  tls: false
+  tls: true
   type: vmess
   udp: true
-  uuid: 069b590d-895b-4707-bf71-7c204c3f6e77
+  uuid: 234a8041-2b4d-44a3-a8d8-523cbfd58dc4
+  ws-opts:
+    headers:
+      Host: bywxdhirqkjj8xaz.v.3dns.vip
+    path: /ws-vmess
 - alterId: 0
   cipher: auto
   name: Unknown_vmess_111
@@ -1044,28 +1033,28 @@ proxies:
   server: 79.127.184.104
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: United States_Peoria_ss_1121
+  name: Ireland_Dublin_ss_1121
+  password: PY_FJeygHOGpr_8C-F1gjGLjGJYAiDoL
+  port: 154
+  server: uk.fusetea.ir
+  type: ss
+- cipher: chacha20-ietf-poly1305
+  name: United States_Peoria_ss_1122
   password: SWBJ2eOCrLJkAAA
   port: 443
   server: 136.176.66.193
   type: ss
 - cipher: aes-256-gcm
-  name: United Kingdom_None_ss_1122
+  name: United Kingdom_None_ss_1123
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 185.176.204.18
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: France_None_ss_1123
+  name: France_None_ss_1124
   password: NcAXc0UZI6yQJE1p8QmOv8
   port: 8388
   server: 57.129.113.16
-  type: ss
-- cipher: aes-256-gcm
-  name: Germany_None_ss_1124
-  password: RexnBgU7EV5ADxG
-  port: 7001
-  server: 213.202.208.199
   type: ss
 - cipher: chacha20-ietf-poly1305
   name: Spain_Barcelona_ss_1125
@@ -1205,7 +1194,6 @@ proxies:
   port: 19999
   server: 202.50.253.72
   type: ss
-  udp: true
 - cipher: aes-256-gcm
   name: Italy_None_ss_1148
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -1219,6 +1207,7 @@ proxies:
   port: 19999
   server: 202.50.253.81
   type: ss
+  udp: true
 - cipher: aes-256-gcm
   name: Italy_None_ss_1150
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -1245,7 +1234,6 @@ proxies:
   port: 19999
   server: 202.50.253.45
   type: ss
-  udp: true
 - cipher: aes-256-gcm
   name: Italy_None_ss_1154
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -1516,13 +1504,13 @@ proxies:
   name: United Kingdom_Enfield_ss_1198
   password: k1dBOmOB4oqi7Ump37a1bQ
   port: 8080
-  server: 82.38.31.198
+  server: 82.38.31.186
   type: ss
 - cipher: chacha20-ietf-poly1305
   name: United Kingdom_Enfield_ss_1199
   password: k1dBOmOB4oqi7Ump37a1bQ
   port: 8080
-  server: 82.38.31.186
+  server: 82.38.31.194
   type: ss
 - cipher: aes-256-gcm
   name: Sweden_Stockholm_ss_11100
@@ -1560,32 +1548,26 @@ proxies:
   port: 19999
   server: 149.40.57.134
   type: ss
-- cipher: aes-256-gcm
-  name: United States_Miami_ss_11106
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.91.107.188
-  type: ss
 - cipher: chacha20-ietf-poly1305
-  name: South Africa_Johannesburg_ss_11107
+  name: South Africa_Johannesburg_ss_11106
   password: aduB9HGxQHjA2SBMRjkHX6
   port: 443
   server: 102.37.156.224
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: South Africa_Johannesburg_ss_11108
+  name: South Africa_Johannesburg_ss_11107
   password: Xsy8Ox4yOV3xLlpxtjzs3X
   port: 16233
   server: 102.133.165.160
   type: ss
-- name: Singapore_Singapore_trojan_11109
+- name: Singapore_Singapore_trojan_11108
   password: 13ad57a3-0db2-417d-9da3-85c6842c2534
   port: 27300
   server: f01.fzvip1.com
   skip-cert-verify: true
   sni: www.biliimg.com
   type: trojan
-- name: United States_San Francisco_trojan_11110
+- name: United States_San Francisco_trojan_11109
   network: ws
   password: ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f
   port: 8443
@@ -1597,7 +1579,7 @@ proxies:
     headers:
       Host: jiangjc.pages.dev
     path: /
-- name: None_None_trojan_11111
+- name: None_None_trojan_11110
   network: ws
   password: '123456'
   port: 2096
@@ -1609,15 +1591,18 @@ proxies:
     headers:
       Host: 321dfbc6.uir-9i6.pages.dev
     path: /
-- name: United States_None_trojan_11112
+- name: United States_None_trojan_11111
+  network: tcp
   password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
   port: 20003
   server: sclass-c2.catcat321.com
+  skip-cert-verify: true
   sni: hk.catxstar.com
   type: trojan
+  udp: true
 - alpn:
   - http/1.1
-  name: Germany_Nuremberg_trojan_11113
+  name: Germany_Nuremberg_trojan_11112
   network: ws
   password: 790c6741-ea40-4af2-99e5-8eaf193d8acc
   port: 2053
@@ -1629,75 +1614,75 @@ proxies:
     headers:
       Host: wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id
     path: /tr/xgIpW572ghv1vWk0aW9?ed=2560
-- name: Singapore_Singapore_trojan_11114
+- name: Singapore_Singapore_trojan_11113
   password: 13ad57a3-0db2-417d-9da3-85c6842c2534
   port: 27100
   server: f01.fzvip1.com
   skip-cert-verify: true
   sni: www.biliimg.com
   type: trojan
-- name: Singapore_Singapore_trojan_11115
+- name: Singapore_Singapore_trojan_11114
   password: 13ad57a3-0db2-417d-9da3-85c6842c2534
   port: 27110
   server: f01.fzvip1.com
   skip-cert-verify: true
   sni: www.biliimg.com
   type: trojan
-- name: Singapore_Singapore_trojan_11116
+- name: Singapore_Singapore_trojan_11115
   password: 13ad57a3-0db2-417d-9da3-85c6842c2534
   port: 27315
   server: f01.fzvip1.com
   skip-cert-verify: true
   sni: www.biliimg.com
   type: trojan
-- name: Singapore_Singapore_trojan_11117
+- name: Singapore_Singapore_trojan_11116
   password: 13ad57a3-0db2-417d-9da3-85c6842c2534
   port: 27160
   server: f01.fzvip1.com
   skip-cert-verify: true
   sni: www.biliimg.com
   type: trojan
-- name: Singapore_Singapore_trojan_11118
+- name: Singapore_Singapore_trojan_11117
   password: 13ad57a3-0db2-417d-9da3-85c6842c2534
   port: 27190
   server: f01.fzvip1.com
   skip-cert-verify: true
   sni: www.biliimg.com
   type: trojan
-- name: Singapore_Singapore_trojan_11119
+- name: Singapore_Singapore_trojan_11118
   password: 13ad57a3-0db2-417d-9da3-85c6842c2534
   port: 27312
   server: f01.fzvip1.com
   skip-cert-verify: true
   sni: www.biliimg.com
   type: trojan
-- name: Malaysia_Kuala Lumpur_trojan_11120
+- name: Malaysia_Kuala Lumpur_trojan_11119
   password: 5931134d1cde66bf83a54acdfebe7ab2
   port: 443
   server: 47.250.84.25
   type: trojan
-- name: Singapore_Singapore_trojan_11121
+- name: Singapore_Singapore_trojan_11120
   password: 13ad57a3-0db2-417d-9da3-85c6842c2534
   port: 27305
   server: f01.fzvip1.com
   skip-cert-verify: true
   sni: www.biliimg.com
   type: trojan
-- name: Singapore_Singapore_trojan_11122
+- name: Singapore_Singapore_trojan_11121
   password: 13ad57a3-0db2-417d-9da3-85c6842c2534
   port: 27150
   server: f01.fzvip1.com
   skip-cert-verify: true
   sni: www.biliimg.com
   type: trojan
-- name: Singapore_Singapore_trojan_11123
+- name: Singapore_Singapore_trojan_11122
   password: 13ad57a3-0db2-417d-9da3-85c6842c2534
   port: 27240
   server: f01.fzvip1.com
   skip-cert-verify: true
   sni: www.biliimg.com
   type: trojan
-- name: Taiwan_Taichung_trojan_11124
+- name: Taiwan_Taichung_trojan_11123
   network: tcp
   password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
   port: 443
@@ -1706,12 +1691,28 @@ proxies:
   sni: zhilegelian444.bpca2026.top
   type: trojan
   udp: true
+- name: Singapore_Singapore_trojan_11124
+  network: tcp
+  password: fad9c91a-2f3e-4c44-aa99-d46d695575f0
+  port: 27200
+  server: f01.fzvip1.com
+  skip-cert-verify: true
+  sni: www.biliimg.com
+  type: trojan
+- name: Singapore_Singapore_trojan_11125
+  network: tcp
+  password: fad9c91a-2f3e-4c44-aa99-d46d695575f0
+  port: 27160
+  server: f01.fzvip1.com
+  skip-cert-verify: true
+  sni: www.biliimg.com
+  type: trojan
 - alpn:
   - h2
   client-fingerprint: firefox
   grpc-opts:
     grpc-service-name: ajv
-  name: United Kingdom_Dagenham_trojan_11125
+  name: United Kingdom_Dagenham_trojan_11126
   network: grpc
   password: N4Z737vvXJ-KqoLKc9pDgRcpSFTy8z4K
   port: 443
@@ -1720,47 +1721,22 @@ proxies:
   sni: fl.global-cdn.org
   type: trojan
   udp: true
-- cipher: chacha20-ietf-poly1305
-  name: Ireland_Dublin_ss_11126
-  password: eCUs1n3b2Fh9b6WATvkNILLBzYbruQ_X
-  port: 154
-  server: uk.fusetea.ir
-  type: ss
-  udp: true
-- cipher: chacha20-ietf-poly1305
-  name: Ireland_Dublin_ss_11127
-  password: PY_FJeygHOGpr_8C-F1gjGLjGJYAiDoL
-  port: 154
-  server: uk.fusetea.ir
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: Italy_None_ss_11128
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.18
-  type: ss
-  udp: true
-- alpn:
-  - ''
-  alterId: 0
+- alterId: 0
   cipher: auto
-  http-opts:
-    headers:
-      Host:
-      - down-cdn.dingtalk.com
-    method: GET
-    path:
-    - /x
-  name: United States_Buffalo_vmess_11129
-  network: http
-  port: 52080
-  server: 172.245.106.236
+  name: United States_Ashburn_vmess_11127
+  network: ws
+  port: 443
+  server: 47.86.90.31
+  servername: bywxdhirqkjj8xaz.v.3dns.vip
   skip-cert-verify: true
-  tls: false
+  tls: true
   type: vmess
   udp: true
-  uuid: 069b590d-895b-4707-bf71-7c204c3f6e77
+  uuid: 234a8041-2b4d-44a3-a8d8-523cbfd58dc4
+  ws-opts:
+    headers:
+      Host: bywxdhirqkjj8xaz.v.3dns.vip
+    path: /ws-vmess
 proxy-groups:
 - name: 节点选择
   type: select
@@ -1787,10 +1763,10 @@ proxy-groups:
   - Czechia_None_ss_1018
   - Switzerland_Zurich_ss_1019
   - Czechia_None_ss_1020
-  - United States_Peoria_ss_1021
-  - United Kingdom_None_ss_1022
-  - France_None_ss_1023
-  - Germany_None_ss_1024
+  - Ireland_Dublin_ss_1021
+  - United States_Peoria_ss_1022
+  - United Kingdom_None_ss_1023
+  - France_None_ss_1024
   - Spain_Barcelona_ss_1025
   - Hong Kong_None_ss_1026
   - France_Paris_ss_1027
@@ -1872,30 +1848,28 @@ proxy-groups:
   - Singapore_Singapore_ss_10103
   - United States_None_ss_10104
   - United States_Atlanta_ss_10105
-  - United States_Miami_ss_10106
+  - South Africa_Johannesburg_ss_10106
   - South Africa_Johannesburg_ss_10107
-  - South Africa_Johannesburg_ss_10108
-  - Singapore_Singapore_trojan_10109
-  - United States_San Francisco_trojan_10110
-  - None_None_trojan_10111
-  - United States_None_trojan_10112
-  - Germany_Nuremberg_trojan_10113
+  - Singapore_Singapore_trojan_10108
+  - None_None_trojan_10109
+  - None_None_trojan_10110
+  - United States_None_trojan_10111
+  - Germany_Nuremberg_trojan_10112
+  - Singapore_Singapore_trojan_10113
   - Singapore_Singapore_trojan_10114
   - Singapore_Singapore_trojan_10115
   - Singapore_Singapore_trojan_10116
   - Singapore_Singapore_trojan_10117
   - Singapore_Singapore_trojan_10118
-  - Singapore_Singapore_trojan_10119
-  - Malaysia_Kuala Lumpur_trojan_10120
+  - Malaysia_Kuala Lumpur_trojan_10119
+  - Singapore_Singapore_trojan_10120
   - Singapore_Singapore_trojan_10121
   - Singapore_Singapore_trojan_10122
-  - Singapore_Singapore_trojan_10123
-  - Taiwan_Taichung_trojan_10124
-  - United Kingdom_Dagenham_trojan_10125
-  - Ireland_Dublin_ss_10126
-  - Ireland_Dublin_ss_10127
-  - Italy_None_ss_10128
-  - United States_Buffalo_vmess_10129
+  - Taiwan_Taichung_trojan_10123
+  - Singapore_Singapore_trojan_10124
+  - Singapore_Singapore_trojan_10125
+  - United Kingdom_Dagenham_trojan_10126
+  - United States_Ashburn_vmess_10127
   - Unknown_vmess_111
   - Unknown_vmess_112
   - Unknown_vmess_113
@@ -1916,10 +1890,10 @@ proxy-groups:
   - Czechia_None_ss_1118
   - Switzerland_Zurich_ss_1119
   - Czechia_None_ss_1120
-  - United States_Peoria_ss_1121
-  - United Kingdom_None_ss_1122
-  - France_None_ss_1123
-  - Germany_None_ss_1124
+  - Ireland_Dublin_ss_1121
+  - United States_Peoria_ss_1122
+  - United Kingdom_None_ss_1123
+  - France_None_ss_1124
   - Spain_Barcelona_ss_1125
   - Hong Kong_None_ss_1126
   - France_Paris_ss_1127
@@ -2001,30 +1975,28 @@ proxy-groups:
   - Singapore_Singapore_ss_11103
   - United States_None_ss_11104
   - United States_Atlanta_ss_11105
-  - United States_Miami_ss_11106
+  - South Africa_Johannesburg_ss_11106
   - South Africa_Johannesburg_ss_11107
-  - South Africa_Johannesburg_ss_11108
-  - Singapore_Singapore_trojan_11109
-  - United States_San Francisco_trojan_11110
-  - None_None_trojan_11111
-  - United States_None_trojan_11112
-  - Germany_Nuremberg_trojan_11113
+  - Singapore_Singapore_trojan_11108
+  - United States_San Francisco_trojan_11109
+  - None_None_trojan_11110
+  - United States_None_trojan_11111
+  - Germany_Nuremberg_trojan_11112
+  - Singapore_Singapore_trojan_11113
   - Singapore_Singapore_trojan_11114
   - Singapore_Singapore_trojan_11115
   - Singapore_Singapore_trojan_11116
   - Singapore_Singapore_trojan_11117
   - Singapore_Singapore_trojan_11118
-  - Singapore_Singapore_trojan_11119
-  - Malaysia_Kuala Lumpur_trojan_11120
+  - Malaysia_Kuala Lumpur_trojan_11119
+  - Singapore_Singapore_trojan_11120
   - Singapore_Singapore_trojan_11121
   - Singapore_Singapore_trojan_11122
-  - Singapore_Singapore_trojan_11123
-  - Taiwan_Taichung_trojan_11124
-  - United Kingdom_Dagenham_trojan_11125
-  - Ireland_Dublin_ss_11126
-  - Ireland_Dublin_ss_11127
-  - Italy_None_ss_11128
-  - United States_Buffalo_vmess_11129
+  - Taiwan_Taichung_trojan_11123
+  - Singapore_Singapore_trojan_11124
+  - Singapore_Singapore_trojan_11125
+  - United Kingdom_Dagenham_trojan_11126
+  - United States_Ashburn_vmess_11127
 - name: 自动选择
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -2051,10 +2023,10 @@ proxy-groups:
   - Czechia_None_ss_1018
   - Switzerland_Zurich_ss_1019
   - Czechia_None_ss_1020
-  - United States_Peoria_ss_1021
-  - United Kingdom_None_ss_1022
-  - France_None_ss_1023
-  - Germany_None_ss_1024
+  - Ireland_Dublin_ss_1021
+  - United States_Peoria_ss_1022
+  - United Kingdom_None_ss_1023
+  - France_None_ss_1024
   - Spain_Barcelona_ss_1025
   - Hong Kong_None_ss_1026
   - France_Paris_ss_1027
@@ -2136,30 +2108,28 @@ proxy-groups:
   - Singapore_Singapore_ss_10103
   - United States_None_ss_10104
   - United States_Atlanta_ss_10105
-  - United States_Miami_ss_10106
+  - South Africa_Johannesburg_ss_10106
   - South Africa_Johannesburg_ss_10107
-  - South Africa_Johannesburg_ss_10108
-  - Singapore_Singapore_trojan_10109
-  - United States_San Francisco_trojan_10110
-  - None_None_trojan_10111
-  - United States_None_trojan_10112
-  - Germany_Nuremberg_trojan_10113
+  - Singapore_Singapore_trojan_10108
+  - None_None_trojan_10109
+  - None_None_trojan_10110
+  - United States_None_trojan_10111
+  - Germany_Nuremberg_trojan_10112
+  - Singapore_Singapore_trojan_10113
   - Singapore_Singapore_trojan_10114
   - Singapore_Singapore_trojan_10115
   - Singapore_Singapore_trojan_10116
   - Singapore_Singapore_trojan_10117
   - Singapore_Singapore_trojan_10118
-  - Singapore_Singapore_trojan_10119
-  - Malaysia_Kuala Lumpur_trojan_10120
+  - Malaysia_Kuala Lumpur_trojan_10119
+  - Singapore_Singapore_trojan_10120
   - Singapore_Singapore_trojan_10121
   - Singapore_Singapore_trojan_10122
-  - Singapore_Singapore_trojan_10123
-  - Taiwan_Taichung_trojan_10124
-  - United Kingdom_Dagenham_trojan_10125
-  - Ireland_Dublin_ss_10126
-  - Ireland_Dublin_ss_10127
-  - Italy_None_ss_10128
-  - United States_Buffalo_vmess_10129
+  - Taiwan_Taichung_trojan_10123
+  - Singapore_Singapore_trojan_10124
+  - Singapore_Singapore_trojan_10125
+  - United Kingdom_Dagenham_trojan_10126
+  - United States_Ashburn_vmess_10127
   - Unknown_vmess_111
   - Unknown_vmess_112
   - Unknown_vmess_113
@@ -2180,10 +2150,10 @@ proxy-groups:
   - Czechia_None_ss_1118
   - Switzerland_Zurich_ss_1119
   - Czechia_None_ss_1120
-  - United States_Peoria_ss_1121
-  - United Kingdom_None_ss_1122
-  - France_None_ss_1123
-  - Germany_None_ss_1124
+  - Ireland_Dublin_ss_1121
+  - United States_Peoria_ss_1122
+  - United Kingdom_None_ss_1123
+  - France_None_ss_1124
   - Spain_Barcelona_ss_1125
   - Hong Kong_None_ss_1126
   - France_Paris_ss_1127
@@ -2265,30 +2235,28 @@ proxy-groups:
   - Singapore_Singapore_ss_11103
   - United States_None_ss_11104
   - United States_Atlanta_ss_11105
-  - United States_Miami_ss_11106
+  - South Africa_Johannesburg_ss_11106
   - South Africa_Johannesburg_ss_11107
-  - South Africa_Johannesburg_ss_11108
-  - Singapore_Singapore_trojan_11109
-  - United States_San Francisco_trojan_11110
-  - None_None_trojan_11111
-  - United States_None_trojan_11112
-  - Germany_Nuremberg_trojan_11113
+  - Singapore_Singapore_trojan_11108
+  - United States_San Francisco_trojan_11109
+  - None_None_trojan_11110
+  - United States_None_trojan_11111
+  - Germany_Nuremberg_trojan_11112
+  - Singapore_Singapore_trojan_11113
   - Singapore_Singapore_trojan_11114
   - Singapore_Singapore_trojan_11115
   - Singapore_Singapore_trojan_11116
   - Singapore_Singapore_trojan_11117
   - Singapore_Singapore_trojan_11118
-  - Singapore_Singapore_trojan_11119
-  - Malaysia_Kuala Lumpur_trojan_11120
+  - Malaysia_Kuala Lumpur_trojan_11119
+  - Singapore_Singapore_trojan_11120
   - Singapore_Singapore_trojan_11121
   - Singapore_Singapore_trojan_11122
-  - Singapore_Singapore_trojan_11123
-  - Taiwan_Taichung_trojan_11124
-  - United Kingdom_Dagenham_trojan_11125
-  - Ireland_Dublin_ss_11126
-  - Ireland_Dublin_ss_11127
-  - Italy_None_ss_11128
-  - United States_Buffalo_vmess_11129
+  - Taiwan_Taichung_trojan_11123
+  - Singapore_Singapore_trojan_11124
+  - Singapore_Singapore_trojan_11125
+  - United Kingdom_Dagenham_trojan_11126
+  - United States_Ashburn_vmess_11127
 rules:
 - DOMAIN,clash.razord.top,DIRECT
 - DOMAIN,yacd.haishan.me,DIRECT
